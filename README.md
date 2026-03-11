@@ -386,7 +386,7 @@ Default: `false`
 
 ### blocked-terms
 
-Newline-separated list of terms that are blocked from appearing in the PR description. If any of these terms are found, the `blocked-terms` check fails. The match is case sensitive.
+Newline-separated list of terms that are blocked from appearing in the PR description. If any of these terms are found, the `blocked-terms` check fails. The match is case-sensitive.
 
 This can be very useful by creating a honeypot for AI. See more in the [honeypot trap section](#honeypot-traps).
 
